@@ -1,0 +1,58 @@
+[
+ [
+  "gross potential rent|base rent|rental income",
+  "Base Rent"
+ ],
+ [
+  "loss to lease|vacancy|bad debt",
+  "Vacancy & Credit Loss"
+ ],
+ [
+  "concession",
+  "Concessions"
+ ],
+ [
+  "cam|recover|reimburs",
+  "Expense Recoveries"
+ ],
+ [
+  "pet|parking|late fee|laundry|other income",
+  "Other Income"
+ ],
+ [
+  "payroll|salar|wages",
+  "Payroll"
+ ],
+ [
+  "r&m|repair|maint|hvac",
+  "Repairs & Maintenance"
+ ],
+ [
+  "turn|make.?ready",
+  "Turnover"
+ ],
+ [
+  "electric|water|gas|utilit|trash",
+  "Utilities"
+ ],
+ [
+  "mgmt|management fee",
+  "Management Fee"
+ ],
+ [
+  "real estate tax|property tax|prop tax",
+  "Real Estate Taxes"
+ ],
+ [
+  "insurance|ins -",
+  "Insurance"
+ ],
+ [
+  "admin|office|legal|g&a",
+  "General & Administrative"
+ ],
+ [
+  "roof replacement|capex|capital",
+  "Capital Expenditures"
+ ]
+]

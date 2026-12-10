@@ -1,0 +1,14 @@
+{
+  "_note": "Per-operator mapping, learned once at onboarding. New operators add a file like this; no code changes.",
+  "by_code": {
+    "4010": "Base Rent",
+    "4200": "Expense Recoveries",
+    "4900": "Other Income",
+    "6110": "Repairs & Maintenance",
+    "6300": "Utilities",
+    "6510": "Management Fee",
+    "6710": "Real Estate Taxes",
+    "6720": "Insurance",
+    "8100": "Capital Expenditures"
+  }
+}

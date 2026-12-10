@@ -1,0 +1,23 @@
+{
+  "revenue": [
+    "Base Rent",
+    "Expense Recoveries",
+    "Other Income",
+    "Vacancy & Credit Loss",
+    "Concessions"
+  ],
+  "opex": [
+    "Payroll",
+    "Repairs & Maintenance",
+    "Turnover",
+    "Utilities",
+    "Management Fee",
+    "Real Estate Taxes",
+    "Insurance",
+    "General & Administrative"
+  ],
+  "below_noi": [
+    "Capital Expenditures",
+    "Debt Service"
+  ]
+}
